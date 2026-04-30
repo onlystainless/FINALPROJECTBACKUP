@@ -1,0 +1,3 @@
+﻿SET IDENTITY_INSERT [dbo].[Games] ON
+INSERT INTO [dbo].[Games] ([Id], [Title], [Genre], [Developer], [ReleaseYear]) VALUES (NULL, NULL, NULL, NULL, NULL)
+SET IDENTITY_INSERT [dbo].[Games] OFF

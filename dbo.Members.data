@@ -1,0 +1,4 @@
+﻿SET IDENTITY_INSERT [dbo].[Members] ON
+INSERT INTO [dbo].[Members] ([Id], [FullName], [Birthdate], [CollegeProgram], [YearInProgram]) VALUES (1, N'ARTHURMORGAN', N'1863-02-04 00:00:00', N'BankRobber', N'Senior')
+INSERT INTO [dbo].[Members] ([Id], [FullName], [Birthdate], [CollegeProgram], [YearInProgram]) VALUES (2, N'GERALTOFRIVIA', N'1780-01-06 00:00:00', N'Witcher', N'Senior')
+SET IDENTITY_INSERT [dbo].[Members] OFF
